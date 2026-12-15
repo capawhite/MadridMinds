@@ -1260,6 +1260,23 @@ main.has-nav {
   border: 1px solid var(--line);
 }
 
+/* About: full portrait — no square crop */
+.page-about .host-block {
+  grid-template-columns: minmax(14rem, 20rem) 1fr;
+  align-items: start;
+  max-width: 920px;
+  gap: 2.5rem;
+}
+
+.page-about .host-photo {
+  width: 100%;
+  height: auto;
+  max-width: 20rem;
+  aspect-ratio: auto;
+  object-fit: contain;
+  display: block;
+}
+
 .host-name {
   font-family: var(--serif);
   font-size: var(--text-card-title);
@@ -1836,6 +1853,15 @@ html.mm-members-locked .site-footer {
     grid-template-columns: 1fr;
     text-align: center;
     justify-items: center;
+  }
+
+  .page-about .host-block {
+    grid-template-columns: 1fr;
+  }
+
+  .page-about .host-photo {
+    max-width: min(20rem, 100%);
+    margin-inline: auto;
   }
 
   .card-grid--2,

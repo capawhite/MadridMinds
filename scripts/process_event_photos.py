@@ -3,6 +3,9 @@
 Convert and lightly enhance selected event photos into photos/web/.
 Uses sips for HEIC → JPEG, Pillow for crop / color / export.
 
+Host portrait (ruy-host*.jpg) is NOT handled here — use
+scripts/process_host_photo.py so the event cool-cast grade is never applied.
+
 Run from repo root:
   python3 scripts/process_event_photos.py
 """
