@@ -141,7 +141,7 @@ def chrome(page_id: str, title: str, description: str, og_title: str, og_desc: s
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/site.css?v=20261215" />
+  <link rel="stylesheet" href="/css/site.css?v=20261216" />
   <link rel="stylesheet" href="/nav-mobile.css" />
 </head>
 <body>
@@ -255,8 +255,9 @@ def copy_learn_guides() -> None:
             cached.write_text(text, encoding="utf-8")
         src = cached.read_text(encoding="utf-8")
         src = src.replace("<html lang=\"en\">", '<html lang="en" data-i18n-page="learnGuide">')
-        src = src.replace('href="css/site.css"', 'href="/css/site.css?v=20261215"')
-        src = src.replace('href="/css/site.css"', 'href="/css/site.css?v=20261215"')
+        src = src.replace('href="css/site.css"', 'href="/css/site.css?v=20261216"')
+        if 'href="/css/site.css?' not in src:
+            src = src.replace('href="/css/site.css"', 'href="/css/site.css?v=20261216"')
         src = src.replace('href="nav-mobile.css"', 'href="/nav-mobile.css"')
         src = src.replace('src="TopHeaderReadable.png"', 'src="/TopHeaderReadable.png"')
         src = src.replace('src="nav-mobile.js"', 'src="/nav-mobile.js"')

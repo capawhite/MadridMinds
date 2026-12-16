@@ -516,8 +516,16 @@ a {
   font-style: normal;
   line-height: 1.7;
   max-width: 34rem;
-  margin: 0.85rem auto 1.6rem;
+  margin: 0.85rem auto 0.7rem;
   text-shadow: 0 1px 16px rgba(0, 0, 0, 0.45);
+}
+
+.hero-support + .hero-support {
+  margin-top: 0.55rem;
+}
+
+.hero-support + .hero-actions {
+  margin-top: 1.35rem;
 }
 
 .hero-note {
