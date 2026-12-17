@@ -19,25 +19,66 @@ nav.nav.mm-nav {
   display: none;
   align-items: center;
   justify-content: center;
+  width: 44px;
+  height: 44px;
   min-width: 44px;
   min-height: 44px;
-  padding: 0.45rem 0.65rem;
-  border: 1px solid rgba(184, 175, 160, 0.25);
+  padding: 0;
+  border: none;
   border-radius: 10px;
-  background: rgba(42, 37, 32, 0.6);
+  background: transparent;
   color: #f5f0e8;
-  font-family: "Jost", sans-serif;
-  font-size: 0.7rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
   cursor: pointer;
   flex-shrink: 0;
   z-index: 220;
 }
 
 .mm-nav-toggle:hover {
-  border-color: rgba(196, 96, 58, 0.5);
   background: rgba(196, 96, 58, 0.12);
+}
+
+.mm-nav-toggle-bars,
+.mm-nav-toggle-bars::before,
+.mm-nav-toggle-bars::after {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: #f5f0e8;
+  border-radius: 1px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.mm-nav-toggle-bars {
+  position: relative;
+}
+
+.mm-nav-toggle-bars::before,
+.mm-nav-toggle-bars::after {
+  content: "";
+  position: absolute;
+  left: 0;
+}
+
+.mm-nav-toggle-bars::before {
+  top: -7px;
+}
+
+.mm-nav-toggle-bars::after {
+  top: 7px;
+}
+
+body.mm-nav-open .mm-nav-toggle-bars {
+  background: transparent;
+}
+
+body.mm-nav-open .mm-nav-toggle-bars::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+
+body.mm-nav-open .mm-nav-toggle-bars::after {
+  top: 0;
+  transform: rotate(-45deg);
 }
 
 .mm-nav-backdrop {
@@ -179,7 +220,7 @@ body.mm-nav-open .mm-nav-backdrop {
   }
 
   .site-nav.mm-nav .site-nav-logo {
-    height: 50px;
+    height: 40px;
   }
 }
 

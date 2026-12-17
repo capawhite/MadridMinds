@@ -141,8 +141,8 @@ def chrome(page_id: str, title: str, description: str, og_title: str, og_desc: s
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/site.css?v=20261216" />
-  <link rel="stylesheet" href="/nav-mobile.css" />
+  <link rel="stylesheet" href="/css/site.css?v=20261217" />
+  <link rel="stylesheet" href="/nav-mobile.css?v=20261217" />
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="nav.skip">Skip to main content</a>
@@ -168,7 +168,7 @@ def chrome(page_id: str, title: str, description: str, og_title: str, og_desc: s
         <a href="/en/" lang="en" hreflang="en" data-locale-link="en">EN</a>
         <a href="/es/" lang="es" hreflang="es" data-locale-link="es">ES</a>
       </nav>
-      <button type="button" class="mm-nav-toggle" data-i18n-aria="nav.menu" aria-label="Open menu" aria-controls="mm-primary-nav" aria-expanded="false" data-i18n="nav.menu">Menu</button>
+      <button type="button" class="mm-nav-toggle" data-i18n-aria="nav.menu" aria-label="Open menu" aria-controls="mm-primary-nav" aria-expanded="false"><span class="mm-nav-toggle-bars" aria-hidden="true"></span></button>
     </div>
     <div class="mm-nav-backdrop" aria-hidden="true"></div>
   </nav>
@@ -255,10 +255,12 @@ def copy_learn_guides() -> None:
             cached.write_text(text, encoding="utf-8")
         src = cached.read_text(encoding="utf-8")
         src = src.replace("<html lang=\"en\">", '<html lang="en" data-i18n-page="learnGuide">')
-        src = src.replace('href="css/site.css"', 'href="/css/site.css?v=20261216"')
+        src = src.replace('href="css/site.css"', 'href="/css/site.css?v=20261217"')
         if 'href="/css/site.css?' not in src:
-            src = src.replace('href="/css/site.css"', 'href="/css/site.css?v=20261216"')
-        src = src.replace('href="nav-mobile.css"', 'href="/nav-mobile.css"')
+            src = src.replace('href="/css/site.css"', 'href="/css/site.css?v=20261217"')
+        src = src.replace('href="nav-mobile.css"', 'href="/nav-mobile.css?v=20261217"')
+        if 'href="/nav-mobile.css?' not in src:
+            src = src.replace('href="/nav-mobile.css"', 'href="/nav-mobile.css?v=20261217"')
         src = src.replace('src="TopHeaderReadable.png"', 'src="/TopHeaderReadable.png"')
         src = src.replace('src="nav-mobile.js"', 'src="/nav-mobile.js"')
         inject = """  <script>
