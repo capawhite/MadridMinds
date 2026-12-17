@@ -611,22 +611,6 @@ a {
         rgba(10, 8, 6, 0.88) 100%
       );
   }
-
-  .glance-strip {
-    margin-top: 0.35rem;
-    border-bottom-color: rgba(184, 175, 160, 0.1);
-  }
-
-  .glance-list {
-    padding: 0.85rem 1.25rem 1rem;
-  }
-
-  .glance-list li {
-    font-size: 0.72rem;
-    letter-spacing: 0.05em;
-    opacity: 0.78;
-    padding: 0 0.85rem;
-  }
 }
 
 .hero .btn-text {
@@ -2175,33 +2159,6 @@ html.mm-members-locked .site-footer {
   background: var(--bg-elev);
 }
 
-.glance-strip {
-  background: var(--bg-elev);
-  border-bottom: 1px solid var(--line);
-}
-
-.glance-list {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.55rem 0;
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 1.1rem 1.5rem;
-}
-
-.glance-list li {
-  padding: 0 1.1rem;
-  font-size: 0.82rem;
-  letter-spacing: 0.06em;
-  color: var(--text);
-}
-
-.glance-list li + li {
-  border-left: 1px solid var(--line);
-}
-
 .inner > .inner--narrow {
   margin-left: auto;
   margin-right: auto;
@@ -2405,27 +2362,7 @@ html.mm-members-locked .site-footer {
   }
 }
 
-@media (max-width: 1000px) {
-  .glance-list {
-    gap: 0.5rem;
-  }
-
-  .glance-list li {
-    padding: 0.35rem 0.85rem;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-  }
-
-  .glance-list li + li {
-    border-left: 1px solid var(--line);
-  }
-}
-
 @media (max-width: 600px) {
-  .glance-list li {
-    font-size: 0.78rem;
-  }
-
   .host-line {
     flex-direction: column;
     text-align: center;
