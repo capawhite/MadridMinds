@@ -1,54 +1,164 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://madridminds.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/" />
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://madridminds.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://madridminds.com/en/the-first-move.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/the-first-move.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/the-first-move.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/the-first-move.html" />
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
+    <loc>https://madridminds.com/es/the-first-move.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/the-first-move.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/the-first-move.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/the-first-move.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://madridminds.com/en/experiences.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/experiences.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/experiences.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/experiences.html" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://madridminds.com/es/experiences.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/experiences.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/experiences.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/experiences.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://madridminds.com/en/book.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/book.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/book.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/book.html" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://madridminds.com/es/book.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/book.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/book.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/book.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://madridminds.com/en/events.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/events.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/events.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/events.html" />
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://madridminds.com/es/events.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/events.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/events.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/events.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://madridminds.com/en/teams.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/teams.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/teams.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/teams.html" />
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://madridminds.com/es/teams.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/teams.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/teams.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/teams.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
     <loc>https://madridminds.com/en/think-ahead.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/think-ahead.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/think-ahead.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/think-ahead.html" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://madridminds.com/es/think-ahead.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/think-ahead.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/think-ahead.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/think-ahead.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://madridminds.com/en/game-plan.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/game-plan.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/game-plan.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/game-plan.html" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://madridminds.com/es/game-plan.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/game-plan.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/game-plan.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/game-plan.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://madridminds.com/en/chess-in-madrid.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/chess-in-madrid.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/chess-in-madrid.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/chess-in-madrid.html" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://madridminds.com/es/chess-in-madrid.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/chess-in-madrid.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/chess-in-madrid.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/chess-in-madrid.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://madridminds.com/en/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/about.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/about.html" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://madridminds.com/es/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madridminds.com/en/about.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://madridminds.com/es/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madridminds.com/en/about.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://madridminds.com/en/learn.html</loc>

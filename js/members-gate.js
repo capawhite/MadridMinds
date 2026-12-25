@@ -44,18 +44,31 @@
     gate.setAttribute("aria-labelledby", "mm-members-gate-title");
     gate.innerHTML =
       '<div class="mm-members-gate-card">' +
-      '<p class="kicker">Members</p>' +
-      '<h1 id="mm-members-gate-title">Member area</h1>' +
-      "<p>Basics for people who’ve already played with MadridMinds. Enter the access code from your booking email.</p>" +
+      '<p class="kicker" data-i18n="members.gateKicker">Members</p>' +
+      '<h1 id="mm-members-gate-title" data-i18n="members.gateTitle">Member area</h1>' +
+      '<p data-i18n="members.gateBody">Basics for people who’ve already played with MadridMinds. Enter the access code from your booking email.</p>' +
       '<form id="mm-members-gate-form" class="mm-members-gate-form">' +
-      '<label for="mm-members-password">Access code</label>' +
+      '<label for="mm-members-password" data-i18n="members.gateLabel">Access code</label>' +
       '<input id="mm-members-password" name="password" type="password" autocomplete="current-password" required />' +
-      '<button type="submit" class="btn btn-primary">Enter</button>' +
-      '<p class="mm-members-gate-error" id="mm-members-gate-error" hidden>That code doesn’t match. Check your booking email.</p>' +
+      '<button type="submit" class="btn btn-primary" data-i18n="members.gateEnter">Enter</button>' +
+      '<p class="mm-members-gate-error" id="mm-members-gate-error" hidden data-i18n="members.gateError">That code doesn’t match. Check your booking email.</p>' +
       "</form>" +
-      '<p class="mm-members-gate-note"><a href="/book.html">Looking for an evening?</a> Book The First Move instead.</p>' +
+      '<p class="mm-members-gate-note"><a href="/book.html" data-i18n="members.gateAlt">Looking for an evening?</a> <span data-i18n="members.gateAltRest">Book Discover Chess instead.</span></p>' +
       "</div>";
     document.body.appendChild(gate);
+    function applyGateI18n() {
+      var dict = window.MM_I18N && window.MM_I18N.dict;
+      if (!dict) return;
+      gate.querySelectorAll("[data-i18n]").forEach(function (el) {
+        var key = el.getAttribute("data-i18n");
+        var value = key.split(".").reduce(function (acc, part) {
+          return acc && acc[part] != null ? acc[part] : null;
+        }, dict);
+        if (value != null) el.textContent = value;
+      });
+    }
+    document.addEventListener("mm:i18n-ready", applyGateI18n);
+    applyGateI18n();
     return gate;
   }
 

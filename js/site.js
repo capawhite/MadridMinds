@@ -136,7 +136,7 @@
       "mailto:" +
       email +
       "?subject=" +
-      encodeURIComponent(subject || "Book your First Move")
+      encodeURIComponent(subject || "Book Discover Chess")
     );
   }
 
@@ -157,9 +157,9 @@
     var aboutHref = pageHref(exp.href || "/experiences.html");
     var actions = isFirst
       ? '<a class="btn btn-primary" href="' +
-        mailLink(t("book.bookSubject", "Book your First Move")) +
+        mailLink(t("book.bookSubject", "Book Discover Chess")) +
         '">' +
-        t("common.bookFirstMove", "Book your First Move") +
+        t("common.bookFirstMove", "Book Discover Chess") +
         "</a>" +
         '<a class="btn btn-ghost" href="#waitlist">' +
         t("common.getNotified", "Get notified of the next dates") +
@@ -175,7 +175,10 @@
     var nameKey =
       isFirst ? "firstMove" : exp.id === "think-ahead" ? "thinkAhead" : "gamePlan";
     var name = t("experiences." + nameKey + "Name", exp.name || "Experience");
-    var eyebrow = exp.number && exp.label ? exp.number + " · " + exp.label : status;
+    var labelKey =
+      isFirst ? "begin" : exp.id === "think-ahead" ? "think" : "plan";
+    var label = t("experiences." + labelKey, exp.label || "");
+    var eyebrow = exp.number && label ? exp.number + " · " + label : status;
     return (
       '<article class="event-card' +
       (featured ? " event-card--featured" : " event-card--soon") +
@@ -207,8 +210,18 @@
   function sessionCard(session, featured) {
     var bookable = isBookableSession(session);
     var exp = experienceById(session.experienceId) || {};
-    var label = session.title || exp.name || "Experience";
-    var tagline = session.tagline || exp.tagline || "";
+    var label = t(
+      "events.sessions." + session.id + ".title",
+      session.title || exp.name || "Experience"
+    );
+    var tagline = t(
+      "events.sessions." + session.id + ".tagline",
+      session.tagline || exp.tagline || ""
+    );
+    var dateLabel = t(
+      "events.sessions." + session.id + ".dateLabel",
+      session.dateLabel || ""
+    );
     var meta = "";
     if (session.timeLabel) {
       meta += "<li>" + escapeHtml(session.timeLabel) + "</li>";
@@ -243,7 +256,7 @@
       escapeHtml(label) +
       "</p>" +
       "<h2>" +
-      escapeHtml(session.dateLabel || "") +
+      escapeHtml(dateLabel) +
       "</h2>" +
       (tagline ? "<p>" + escapeHtml(tagline) + "</p>" : "") +
       (meta ? '<ul class="event-meta-list">' + meta + "</ul>" : "") +
@@ -413,12 +426,18 @@
             '<article class="events-past-card">' +
             '<div class="events-past-copy">' +
             '<p class="kicker">' +
-            escapeHtml(event.dateLabel || "") +
+            escapeHtml(
+              t("events.past." + event.id + ".dateLabel", event.dateLabel || "")
+            ) +
             "</p>" +
             "<h3>" +
-            escapeHtml(event.title || "Evening") +
+            escapeHtml(t("events.past." + event.id + ".title", event.title || "Evening")) +
             "</h3>" +
-            (event.blurb ? "<p>" + escapeHtml(event.blurb) + "</p>" : "") +
+            (event.blurb
+              ? "<p>" +
+                escapeHtml(t("events.past." + event.id + ".blurb", event.blurb)) +
+                "</p>"
+              : "") +
             "</div>" +
             feature +
             (support
@@ -433,7 +452,7 @@
 
   function homeActionCtas() {
     var hasDates = bookableSessions().length > 0;
-    var bookLabel = t("common.bookFirstMove", "Book your First Move");
+    var bookLabel = t("common.bookFirstMove", "Book Discover Chess");
     var exploreLabel = t("home.exploreEvenings", "Explore evenings");
     var bookHref = pageHref("/book.html");
     var exploreHref = pageHref("/events.html");

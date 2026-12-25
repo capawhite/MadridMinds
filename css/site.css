@@ -253,9 +253,6 @@ a {
   text-underline-offset: 4px;
 }
 
-.lang-switch a[data-locale-link="es"] {
-  display: none;
-}
 
 /* —— Buttons —— */
 .btn {

@@ -7,8 +7,8 @@ window.MM_CONFIG = {
   i18n: {
     defaultLocale: "en",
     locales: ["en", "es"],
-    /** Keep false until Spanish copy is ready for public visitors. */
-    spanishPublic: false
+    /** Spanish is optional via the EN/ES switch. English remains the default. */
+    spanishPublic: true
   },
 
   contact: {
@@ -78,7 +78,7 @@ window.MM_CONFIG = {
   /**
    * Future slots. Keep false / empty until real assets exist.
    * nameThePlayer: playful email-capture mini-game (not built)
-   * womensEdition: a women's edition of The First Move
+   * womensEdition: a women's edition of Discover Chess
    * giftVouchers: gift an evening
    * testimonials: [{ quote, attribution, role }] — Teams page only; stay hidden while empty
    * clientLogos: [{ src, alt, name }] — Teams page only; stay hidden while empty
@@ -100,7 +100,7 @@ window.MM_CONFIG = {
    *   timeLabel: "19:00",
    *   city: "Madrid",
    *   seatsLabel: "Small group",
-   *   mailtoSubject: "Book your First Move — 12 November"
+   *   mailtoSubject: "Book Discover Chess — 12 November"
    * }
    */
   sessions: [
@@ -122,7 +122,7 @@ window.MM_CONFIG = {
   pastEvents: [
     {
       id: "tfm-2026-11-17",
-      title: "The First Move",
+      title: "Discover Chess",
       dateLabel: "Tuesday 17 November 2026",
       blurb:
         "A beginner evening around the board — stories, play, and good company.",
@@ -134,7 +134,7 @@ window.MM_CONFIG = {
     },
     {
       id: "tfm-2026-11-10",
-      title: "The First Move",
+      title: "Discover Chess",
       dateLabel: "Tuesday 10 November 2026",
       blurb:
         "A beginner evening around the board — stories, play, and good company.",
@@ -161,42 +161,42 @@ window.MM_CONFIG = {
     {
       id: "the-first-move",
       number: "01",
-      label: "Begin",
-      name: "The First Move",
+      label: "Discover",
+      name: "Discover Chess",
       tagline: "Your first chess evening.",
-      promise: "Chess is easier than you think.",
+      promise: "Stories, culture and learning to play.",
       href: "the-first-move.html",
       durationKey: "duration",
       cadence: "most-often",
-      audience: "Complete beginners",
+      audience: "People new to chess",
       nextId: "think-ahead",
-      nextCta: "Continue with Think Ahead"
+      nextCta: "Continue with Thinking Differently"
     },
     {
       id: "think-ahead",
       number: "02",
       label: "Think",
-      name: "Think Ahead",
-      tagline: "Start seeing what good players see.",
-      promise: "Start seeing what good players see.",
+      name: "Thinking Differently",
+      tagline: "Patterns, puzzles and different approaches.",
+      promise: "Patterns, puzzles and different approaches.",
       href: "think-ahead.html",
       durationKey: "duration",
       cadence: "less-often",
-      audience: "You know how the pieces move",
+      audience: "You know the basics",
       nextId: "game-plan",
-      nextCta: "Continue with Game Plan"
+      nextCta: "Continue with Strategic Thinking"
     },
     {
       id: "game-plan",
       number: "03",
-      label: "Plan",
-      name: "Game Plan",
-      tagline: "Start playing with a plan.",
-      promise: "Start playing with a plan.",
+      label: "Decide",
+      name: "Strategic Thinking",
+      tagline: "Plans, alternatives and decisions.",
+      promise: "Plans, alternatives and decisions.",
       href: "game-plan.html",
       durationKey: "duration",
       cadence: "less-often",
-      audience: "Beginners who want more purpose",
+      audience: "Curious about strategy and decisions",
       nextId: null,
       nextCta: null
     }

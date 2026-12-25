@@ -2,26 +2,22 @@ User-agent: *
 Allow: /
 Disallow: /download.html
 Disallow: /madrid-minds-rules.html
-Disallow: /es/
 
 # AI search / citation crawlers
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /download.html
 Disallow: /madrid-minds-rules.html
-Disallow: /es/
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /download.html
 Disallow: /madrid-minds-rules.html
-Disallow: /es/
 
 User-agent: Claude-SearchBot
 Allow: /
 Disallow: /download.html
 Disallow: /madrid-minds-rules.html
-Disallow: /es/
 
 # Training crawlers
 User-agent: GPTBot
